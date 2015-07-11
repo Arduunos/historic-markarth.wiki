@@ -10,7 +10,7 @@ Thank you for downloading my WIP! Please feel welcome to add comments on the git
 - Street lamps added to the more 'upper class' part of the lower levels, and the tops of a few arches
 - Added and cluttered entrances to the underground district, the new bakeshop/meadery, and a bathhouse
 
-Upper Level:
+**Upper Level:**
 
 - Cluttered entrances to Ogmund's House, Endon's House, the Temple of Talos, and the Treasury to reflect the unique identities of each building
 - Decorated the entrance to Understone Keep with ornate Markarth banners and Dwemer clutter
